@@ -1,7 +1,7 @@
 {
   "dependencies": {
     "@hookform/error-message": "2.0.1",
-    "@hookform/resolvers": "7.0.12",
+    "@hookform/resolvers": "7.0.13",
     "@mpth/react-no-ssr": "1.0.1",
     "@react-hook/previous": "1.0.1",
     "@szhsin/react-menu": "4.5.2",
@@ -14,9 +14,9 @@
     "motion": "14.14.0",
     "next": "16.5.1",
     "nextjs-toploader": "3.9.17",
-    "nodemailer": "10.6.5",
+    "nodemailer": "10.6.6",
     "pattern.css": "1.0.0",
-    "query-string": "10.0.0",
+    "query-string": "10.0.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "react-hook-form": "7.93.0",
