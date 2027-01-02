@@ -1,7 +1,7 @@
 {
   "dependencies": {
     "@hookform/error-message": "2.0.1",
-    "@hookform/resolvers": "7.0.26",
+    "@hookform/resolvers": "7.1.0",
     "@mpth/react-no-ssr": "1.0.1",
     "@react-hook/previous": "1.0.1",
     "@szhsin/react-menu": "4.5.3",
@@ -9,7 +9,7 @@
     "axios": "1.23.0",
     "dayjs": "1.11.23",
     "gif-tsx": "0.1.5",
-    "i18next": "27.2.16",
+    "i18next": "27.2.17",
     "microcms-js-sdk": "3.6.0",
     "motion": "14.14.0",
     "next": "16.5.3",
@@ -23,7 +23,7 @@
     "react-icons": "5.7.0",
     "react-image-gallery": "2.1.2",
     "react-loader-spinner": "8.0.2",
-    "react-modern-drawer": "1.4.0",
+    "react-modern-drawer": "1.5.1",
     "react-share": "6.1.0",
     "react-social-icons": "6.27.0",
     "react-spacer": "1.3.0",
@@ -33,7 +33,7 @@
     "ress": "6.0.0",
     "use-breakpoint": "4.0.10",
     "usehooks-ts": "3.1.1",
-    "yet-another-react-lightbox": "3.33.2",
+    "yet-another-react-lightbox": "3.33.3",
     "zod": "4.6.7",
     "zod-i18n-map": "3.0.1",
     "zustand": "5.1.1"
